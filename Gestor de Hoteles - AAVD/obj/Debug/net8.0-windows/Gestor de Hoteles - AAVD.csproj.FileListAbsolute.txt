@@ -1,0 +1,46 @@
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Gestor de Hoteles - AAVD.exe
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Gestor de Hoteles - AAVD.deps.json
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Gestor de Hoteles - AAVD.runtimeconfig.json
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Gestor de Hoteles - AAVD.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Gestor de Hoteles - AAVD.pdb
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\AcrylicUI.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\ExCSS.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Fizzler.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtime.osx.10.10-x64.CoreCompat.System.Drawing.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\Svg.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libcairo.2.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libfontconfig.1.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libfreetype.6.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libgdiplus-lighthouse.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libgdiplus.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libgif.7.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libglib-2.0.0.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libintl.8.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libjpeg.9.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libpcre.1.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libpixman-1.0.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libpng16.16.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libtiff.5.dylib
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.csproj.AssemblyReference.cache
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.Carga.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmClientes.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmFactura.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmLogin.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmPlanning.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmPrincipal.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.Properties.Resources.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmRecepcion.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmReportes.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmUsuarios.resources
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.csproj.GenerateResource.cache
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.AssemblyInfoInputs.cache
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.AssemblyInfo.cs
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.csproj.CoreCompileInputs.cache
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor d.9490D7AA.Up2Date
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\refint\Gestor de Hoteles - AAVD.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.pdb
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor de Hoteles - AAVD.genruntimeconfig.cache
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\ref\Gestor de Hoteles - AAVD.dll
+D:\Users\Tedss\Documents\Desarrollo\Programacion\c#\Gestor de Hoteles - AAVD\Gestor de Hoteles - AAVD\obj\Debug\net8.0-windows\Gestor_de_Hoteles___AAVD.frmHoteles.resources

@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|d:\\users\\tedss\\documents\\desarrollo\\programacion\\c#\\gestor de hoteles - aavd\\gestor de hoteles - aavd\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|d:\\users\\tedss\\documents\\desarrollo\\programacion\\c#\\gestor de hoteles - aavd\\gestor de hoteles - aavd\\hoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\hoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|d:\\users\\tedss\\documents\\desarrollo\\programacion\\c#\\gestor de hoteles - aavd\\gestor de hoteles - aavd\\hoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\hoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|d:\\users\\tedss\\documents\\desarrollo\\programacion\\c#\\gestor de hoteles - aavd\\gestor de hoteles - aavd\\frmplanning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\frmplanning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|d:\\users\\tedss\\documents\\desarrollo\\programacion\\c#\\gestor de hoteles - aavd\\gestor de hoteles - aavd\\frmplanning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\frmplanning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\gestor de hoteles - aavd\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|d:\\users\\tedss\\documents\\desarrollo\\programacion\\c#\\gestor de hoteles - aavd\\gestor de hoteles - aavd\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A21D1D14-2208-428D-A6B2-104340370D64}|Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD.csproj|solutionrelative:gestor de hoteles - aavd\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPlanning.cs",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPlanning.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\frmPlanning.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPlanning.cs",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\frmPlanning.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAewAkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:25:11.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hoteles.cs",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\Hoteles.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\Hoteles.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\Hoteles.cs",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\Hoteles.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAewBkBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:17:06.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hoteles.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\Hoteles.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\Hoteles.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\Hoteles.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\Hoteles.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:16:15.196Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmPlanning.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPlanning.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\frmPlanning.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPlanning.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\frmPlanning.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:04:27.81Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\Usuarios.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\Usuarios.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\Usuarios.cs",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\Usuarios.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAADgvxUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T22:57:00.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPrincipal.cs",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\frmPrincipal.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPrincipal.cs",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\frmPrincipal.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAkwDQBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T22:45:08.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Gestor de Hoteles - AAVD\\frmPrincipal.cs",
+              "ToolTip": "D:\\Users\\Tedss\\Documents\\Desarrollo\\Programacion\\c#\\Gestor de Hoteles - AAVD\\Gestor de Hoteles - AAVD\\frmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Gestor de Hoteles - AAVD\\frmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T22:45:05.868Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
